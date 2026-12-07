@@ -509,10 +509,8 @@ export default function App() {
 
       {/* ============================ HEADER ============================ */}
       <header
-        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
-          headerSolid
-            ? 'bg-[#FAF6F3]/95 backdrop-blur-md shadow-[0_4px_24px_rgba(28,27,26,0.06)] py-3'
-            : 'bg-transparent py-5'
+        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-[#FAF6F3]/95 backdrop-blur-md shadow-[0_4px_24px_rgba(28,27,26,0.06)] ${
+          headerSolid ? 'py-3' : 'py-5'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 flex items-center justify-between gap-4">
@@ -603,7 +601,7 @@ export default function App() {
               The Salon{' '}
               <span className="italic font-semibold text-[#9E7B4F]">Unisex</span>
             </h1>
-            <p className="mt-5 text-[#544E4A] text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
+            <p className="mt-5 w-full text-center text-[#544E4A] text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
               Precision hair artistry, bespoke grooming and luminous skin rituals
               for everyone, crafted with care, style and a little quiet luxury.
             </p>
